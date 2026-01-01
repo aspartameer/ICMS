@@ -17,32 +17,52 @@
 
 ---
 
-## ✨ 特性
+### ✨ 特性一览
 
-| 模块 | 功能 |
-| ---- | ---- |
+| 模块 | 功能点 |
+| ---- | ------ |
 | 🔐 登录 | 员工账号 + 门店编号双因子认证 |
 | 👤 顾客 | 增删改查、分页浏览、多条件组合查询 |
 | 🧑‍💼 员工 | 信息维护、一键保存 |
 | 🏆 VIP | 等级、余额管理 |
 | 🖥️ 机器 | 区域（A/B/C）+ 占用状态实时显示 |
-| ⬆️ 上机 | 身份证校验 → 分配空闲机位 |
-| ⬇️ 下机 | 自动结算时长并写入日志 |
+| ⬆️ 上机 | 身份证校验 + 空闲机位分配 |
+| ⬇️ 下机 | 一键结算时长并写入日志 |
 | 🗃️ 数据库 | 单文件 `.accdb`，零配置部署 |
 
 ---
 
-## 🚀 快速开始
+### 🚀 快速开始
 
-### 1) 绿色运行
-1. 下载 [最新 Release](https://github.com/YOUR_NAME/WBGLXT/releases)
-2. 解压后双击 `WBGLXT.exe`
-3. 同目录放置 `WBGLXT.accdb` 即可运行
+1. **克隆仓库**  
+   ```bash
+   git clone https://github.com/aspartameer/ICMS.git
+   cd ICMS
+   ```
+安装运行环境
+Windows 10/11（WinForms 仅支持 Windows）  
+.NET 8 SDK  
+Access Database Engine  
 
-### 2) 源码编译
-```bash
-git clone https://github.com/YOUR_NAME/WBGLXT.git
-cd WBGLXT
-dotnet build -c Release
-dotnet run --project WBGLXT
-需 .NET 8.0 SDK + Access Database Engine
+双击 WBGLXT.csproj → Visual Studio 2022+ 启动 → F5 即可运行。  
+默认登录
+用户名	密码	门店编号  
+1001	1234	001  
+### 📁 项目结构
+  ```bash
+  WBGLXT/
+  ├── WBGLXT.csproj          // 项目文件（双击打开）
+  ├── Program.cs             // 入口
+  ├── WBGLXT.accdb           // 数据库（单文件）
+  ├── Forms/                 // 所有窗体（顾客|员工|VIP|机位）
+  └── README.md              // 本文件
+  ```
+### ⚠️ 常见问题
+表格
+报错提示	一键解决
+“找不到 .accdb” ->	确认数据库文件与 exe 同目录  
+“未注册 OLEDB 提供程序” -> 安装 Access Database Engine  
+Linux/Mac 无法运行 ->	WinForms 仅支持 Windows
+<p align="center">
+  <b>⭐ 如果帮到了你，记得点颗 Star ！</b>
+</p>
